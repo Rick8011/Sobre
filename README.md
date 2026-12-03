@@ -1,4 +1,4 @@
-# Olá! Eu sou o Junior 👋
+# Olá! Eu sou o Ricardo 👋
 
 🎓 Estudante do curso técnico em **Desenvolvimento de Sistemas** na **ETEC Vasco Antônio Venchiarutti** (Jundiaí/SP).  
 💻 Apaixonado por desenvolvimento web full-stack, modelagem de bancos de dados, sistemas desktop e prototipação criativa de jogos.
@@ -40,8 +40,7 @@
 
 <div align="center">
   <a href="https://github.com/Rick8011">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Rick8011&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rick8011&layout=compact&langs_count=7&theme=tokyonight&locale=pt-br" alt="Linguagens mais usadas" />
+    <img src="https://streak-stats.demolab.com?user=Rick8011&theme=tokyonight&locale=pt_BR" alt="Sequência de Contribuições" />
   </a>
 </div>
 
